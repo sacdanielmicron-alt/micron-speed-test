@@ -1,0 +1,74 @@
+:root {
+  --bg: #0b0b0d;
+  --card: #0f1113;
+  --muted: #9aa3ad;
+  --accent: #7c3aed;
+  --accent2: #06b6d4;
+  --radius: 12px;
+  font-family: Inter, sans-serif;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #e6eef6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.container {
+  max-width: 500px;
+  width: 100%;
+  background: var(--card);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+header h1 {
+  margin: 0;
+  font-size: 24px;
+  text-align: center;
+}
+.informer, .select-provider, .buttons, .results, .export {
+  margin-top: 20px;
+}
+label {
+  font-size: 14px;
+  color: var(--muted);
+}
+select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  background: var(--bg);
+  color: inherit;
+}
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: var(--accent);
+  color: #fff;
+  font-weight: bold;
+}
+button:hover {
+  background: var(--accent2);
+}
+.results div {
+  margin-top: 10px;
+  font-size: 16px;
+}
+.export {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  justify-content: center;
+}
+footer {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+}

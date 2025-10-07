@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Micron Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Micron Speed Test</h1>
+    </header>
+    <div class="informer">
+      <div>IP: <span id="user-ip">carregando...</span></div>
+      <div>Provedor estimado: <span id="user-isp">—</span></div>
+    </div>
+    <div class="select-provider">
+      <label for="prov">Selecione seu provedor:</label>
+      <select id="prov">
+        <option value="">— Nenhum —</option>
+        <option>Tim</option>
+        <option>Vivo</option>
+        <option>Claro</option>
+        <option>SKY</option>
+        <option>JustWeb</option>
+        <option>GlobalNet</option>
+      </select>
+    </div>
+    <div class="buttons">
+      <button id="btnStart">Iniciar Teste</button>
+    </div>
+    <div class="results" style="display: none;">
+      <div>Download: <span id="res-down">0 Mbps</span></div>
+      <div>Upload: <span id="res-up">0 Mbps</span></div>
+      <div>Ping: <span id="res-ping">0 ms</span></div>
+      <div>Jitter: <span id="res-jitter">0 ms</span></div>
+    </div>
+    <div class="export">
+      <button id="btnCopy">Copiar resultado</button>
+      <button id="btnDownload">Download .txt</button>
+    </div>
+    <footer>
+      <div>Teste de velocidade Micron</div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
